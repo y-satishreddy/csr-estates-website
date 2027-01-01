@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Meta Description -->
+    <meta
+      name="description"
+      content="Discover premium properties with CSR Estates. Find your dream home, apartment, or investment property today."
+    />
+    <!-- Meta Keywords -->
+    <meta
+      name="keywords"
+      content="real estate, property, apartment, house, investment, CSR Estates, luxury homes, residential property, commercial property"
+    />
+    <!-- Author (optional) -->
+    <meta name="author" content="CSR Estates" />
+    <!-- Viewport for responsiveness -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Page Title -->
+    <title>CSR Estates - Your Dream Property Awaits</title>
+
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="https://csrestates.com/favicon/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="https://csrestates.com/favicon/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="https://csrestates.com/favicon/favicon-16x16.png"
+    />
+    <link
+      rel="manifest"
+      href="https://csrestates.com/assets/site.webmanifest"
+    />
+    <link
+      rel="mask-icon"
+      href="https://csrestates.com/assets/safari-pinned-tab.svg"
+      color="#5bbad5"
+    />
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+    />
+    <!-- Custom CSS File -->
+    <link rel="stylesheet" href="./assets/style.css" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font-File -->
+    <link rel="stylesheet" href="https://use.typekit.net/azd0btf.css" />
+    <!-- JS File -->
+    <script src="./assets/index.js" defer></script>
+  </head>
+  <body>
+    <!-- Navbar Start-->
+    <nav class="fixed top-0 left-0 text-white w-full z-50 navbar">
+      <div class="max-w-[1400px] mx-auto md:px-8 px-4 py-2 bg-[#5b6948]">
+        <div class="flex justify-between h-14 items-center">
+          <!-- Logo -->
+          <div class="flex-shrink-0 h-full">
+            <a href="#" class="flex items-center justify-center">
+              <img
+                src="./assets/Home/Main_logo.svg"
+                alt="Logo"
+                class="h-12 md:h-14 w-auto mt-[5px]"
+              />
+            </a>
+          </div>
+
+          <!-- Desktop/Tablet Menu -->
+          <div class="hidden md:flex space-x-8 items-center h-14">
+            <a href="#" class="text-green-200 flex items-center h-14">HOME</a>
+
+            <!-- Dropdown -->
+            <!-- <div class="relative group h-16 flex items-center">
+              <button class="hover:text-green-200 h-16 flex items-center">
+                PROJECTS
+              </button>
+              <div
+                class="absolute top-full left-0 hidden group-hover:block bg-white text-black rounded shadow-md w-40"
+              >
+                <a href="#" class="block px-2 py-2 hover:bg-gray-100"
+                  >Project 1</a
+                >
+                <a href="#" class="block px-2 py-2 hover:bg-gray-100"
+                  >Project 2</a
+                >
+                <a href="#" class="block px-2 py-2 hover:bg-gray-100"
+                  >Project 3</a
+                >
+              </div>
+            </div> -->
+
+            <a
+              href="D:\CSRDevelopment\contact.html"
+              class="hover:text-green-200 flex items-center h-14"
+              >CONTACT</a
+            >
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <div class="md:hidden">
+            <button
+              id="menu-btn"
+              class="flex flex-col justify-center items-center w-10 h-10 p-1 space-y-2"
+            >
+              <span
+                class="block w-8 h-0.5 bg-white rounded transition-all duration-600 origin-center"
+              ></span>
+              <span
+                class="block w-8 h-0.5 bg-white rounded transition-all duration-600 opacity-100"
+              ></span>
+              <span
+                class="block w-8 h-0.5 bg-white rounded transition-all duration-600 origin-center"
+              ></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-[#5b6948] text-white px-4 pt-4 pb-4 space-y-6"
+      >
+        <a href="#" class="block text-green-200">HOME</a>
+        <!-- <div>
+          <button
+            id="mobile-projects-btn"
+            class="w-full text-left hover:text-green-200 flex justify-between items-center"
+          >
+            PROJECTS
+            <span id="arrow" class="transform transition-transform">▼</span>
+          </button>
+          <div id="mobile-projects-menu" class="ml-4 space-y-4 hidden">
+            <a href="#" class="block hover:text-green-200">Project 1</a>
+            <a href="#" class="block hover:text-green-200">Project 2</a>
+            <a href="#" class="block hover:text-green-200">Project 3</a>
+          </div>
+        </div> -->
+        <a
+          href="D:\CSRDevelopment\contact.html"
+          class="block hover:text-green-200"
+          >CONTACT</a
+        >
+      </div>
+    </nav>
+    <!-- Navbar End-->
+    <!-- <section class="h-16 w-full"></section> -->
+    <section class="w-full bg-white">
+      <div
+        class="w-full max-w-[1400px] mx-auto relative overflow-hidden h-[93vh] md:h-[650px]"
+      >
+        <div class="swiper h-full">
+          <div class="swiper-wrapper">
+            <!-- Slide 1 -->
+            <div class="swiper-slide relative">
+              <img
+                src="./assets/Home/Cover/Cover_1.jpg"
+                alt="slider-1-image-desktop"
+                class="hidden md:block w-full h-auto object-cover"
+              />
+              <img
+                src="./assets/Home/Cover/Cover_1_mobile.png"
+                alt="slider-1-image-mobile"
+                class="block md:hidden object-contain mx-auto"
+              />
+              <div
+                class="absolute bottom-12 md:bottom-10 px-1 md:left-1/2 md:-translate-x-1/2 text-center text-white"
+              >
+                <h3 class="w-full md:mx-auto text-[#01CC64]">
+                  BUILDING ECOSYSTEMS WHERE PEOPLE CAN GROW, CONNECT & LIVE IN
+                  HARMONY
+                </h3>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="swiper-slide relative">
+              <img
+                src="./assets/Home/Cover/Cover_2.jpg"
+                class="hidden md:block object-cover"
+                alt="slider-2-image-desktop"
+              />
+              <img
+                src="./assets/Home/Cover/Cover_2_mobile.jpg"
+                class="block md:hidden object-cover"
+                alt="slider-2-image-mobile"
+              />
+              <div
+                class="absolute bottom-[40%] md:left-1/2 md:-translate-x-1/2 text-center text-white px-2"
+              >
+                <h3 class="w-full mx-auto">
+                  DEVELOPING MODERN SPACES WITH
+                  <br class="md:block hidden" />INNOVATION AND COLLABORATION
+                </h3>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="swiper-slide relative">
+              <img
+                src="./assets/Home/Cover/Cover_3.jpg"
+                class="hidden md:block object-cover"
+                alt="slider-3-image-desktop"
+              />
+              <img
+                src="./assets/Home/Cover/Cover_3_mobile.jpg"
+                class="block md:hidden object-cover"
+                alt="slider-3-image-mobile"
+              />
+              <div
+                class="absolute bottom-[40%] md:left-1/2 md:-translate-x-1/2 text-center text-white px-2 w-full"
+              >
+                <h3 class="w-full mx-auto">
+                  CRAFTING SUSTAINABLE SPACES FOR
+                  <br />A GREENER TOMORROW
+                </h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pagination at bottom -->
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+    <!-- Carousel Banner End -->
+    <!-- Content Section Start -->
+    <section
+      class="w-full max-w-[1400px] px-4 md:px-8 py-[65px] md:py-[100px] mx-auto"
+    >
+      <p class="text-center w-[100%] md:w-[70%] mx-auto">
+        We are dedicated to developing projects that prioritise sustainability
+        at every stage of our design and execution process. Whether it’s homes,
+        offices, or commercial landmarks, each development is constructed to
+        minimise environmental impact, achieve top green rating standards, and
+        utilise the latest technology. The outcome is spaces that improve lives
+        and inspire others to pursue a similar path.
+      </p>
+    </section>
+    <!-- Content Section End -->
+    <!-- Vision Mission Content Start -->
+    <section class="w-full max-w-[1400px] mx-auto">
+      <img
+        src="./assets/Home/Vission_mission.png"
+        alt="vision-mission"
+        class="w-full block"
+      />
+    </section>
+    <section class="w-full max-w-[1400px] mx-auto md:-mt-[140px] px-4 md:px-8">
+      <div
+        class="flex flex-col md:flex-row justify-between items-start gap-[65px] md:gap-[80px] md:gap-0"
+      >
+        <!-- Vision -->
+        <div class="w-full md:w-[35%]">
+          <h1 class="font-semibold mb-2 text-[#01CC64]">VISION</h1>
+          <p class="text-left">
+            To be a globally recognized and trusted entity known for driving
+            innovation, fostering growth, and delivering exceptional value
+            across diverse industries. We envision a future where our commitment
+            to ethical practices, forward-thinking solutions, and enduring
+            relationships helps shape a world of sustainable progress,
+            prosperity, and positive impact.
+          </p>
+        </div>
+
+        <!-- Mission -->
+        <div class="w-full md:w-[35%] md:text-right">
+          <h2 class="text-left md:text-right mb-2 text-[#01CC64]">MISSION</h2>
+          <p class="text-left md:text-right">
+            By fostering a culture of continuous innovation, operational
+            excellence, and ethical collaboration, we deliver solutions that
+            exceed expectations across industries. We empower our teams to drive
+            growth, embrace forward-thinking technologies, and build enduring
+            relationships, ensuring our work creates lasting value and a
+            positive impact on society.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- vision-mission Content End -->
+    <!-- Values Section Start -->
+    <section
+      class="w-full max-w-[1400px] mx-auto px-4 md:px-8 py-[65px] md:py-[80px]"
+    >
+      <h2 class="text-left md:text-center text-[#01CC64] pb-5 md:pb-10">
+        VALUES
+      </h2>
+      <div class="flex flex-col md:flex-row gap-5 md:gap-16">
+        <div class="flex flex-col gap-5 md:gap-10 w-full md:w-1/2">
+          <div class="flex items-start gap-4">
+            <img
+              src="./assets/Home/Values/Sustainability.svg"
+              alt="sustainability"
+              class="w-12 h-18"
+            />
+            <div>
+              <h3 class="text-[#677553]">SUSTAINABILITY</h3>
+              <p class="">
+                Driving responsible practices that balance growth, societal
+                harmony, and reducing environmental impact.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <img
+              src="./assets/Home/Values/Relationship.svg"
+              alt="relationship"
+              class="w-12 h-18"
+            />
+            <div>
+              <h3 class="text-[#677553]">RELATIONSHIP</h3>
+              <p class="">
+                Building lasting, trust-based relationships with customers,
+                partners, and stakeholders, ensuring mutual growth and
+                satisfaction.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col w-full md:w-1/2 gap-5 md:gap-10">
+          <div class="flex items-start gap-4">
+            <img
+              src="./assets/Home/Values/Inclusive_Ethical.svg"
+              alt="inclusive-ethical"
+              class="w-12 h-18"
+            />
+            <div>
+              <h3 class="text-[#677553]">INCLUSIVE & ETHICAL</h3>
+              <p class="">
+                Upholding fairness and integrity in all actions while fostering
+                an inclusive environment that welcomes diverse perspectives and
+                contributions.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <img
+              src="./assets/Home/Values/Innovation.svg"
+              alt="innovation"
+              class="w-12 h-18"
+            />
+            <div>
+              <h3 class="text-[#677553]">INNOVATION</h3>
+              <p class="">
+                Pioneering forward-thinking solutions that adapt to changing
+                needs and inspire progress.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Values Section End -->
+    <!-- Projects Start -->
+    <section class="w-full max-w-[1400px] mx-auto">
+      <h2 class="text-center text-[#01CC64]">PROJECTS</h2>
+      <img
+        src="./assets/Home/Projects/projects.svg"
+        alt="projects"
+        class="w-full h-auto block"
+      />
+    </section>
+    <!-- Projects End -->
+    <!-- Footer Start -->
+    <footer class="text-white flex flex-col items-center justify-center">
+      <div
+        class="w-full max-w-[1400px] mx-auto py-[65px] md:py-[80x] px-4 md:px-8 flex flex-col md:flex-row justify-between gap-4 bg-[#505642]"
+      >
+        <!-- Left Side (Contact Info) -->
+        <div class="flex flex-col justify-center">
+          <a
+            href="tel:+914023118484"
+            class="text-[#01CC64] font-semibold text-2xl"
+            target="_blank"
+          >
+            +91 40 2311 8484
+          </a>
+          <a href="mailto:info@dummyemail.com" target="_blank">
+            info@dummyemail.com
+          </a>
+          <p class="text-[white]">CIN: U70102TG1996PLC022903</p>
+        </div>
+
+        <!-- Right Side (Map & Address) -->
+        <div class="flex flex-col space-y-3 text-sm md:text-base">
+          <div class="w-full h-30 md:h-40">
+            <iframe
+              class="w-full h-full rounded"
+              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15225.188272612912!2d78.385201!3d17.44549!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb915fdb812229%3A0x54646b51e61ed53c!2sCSR%20Estate!5e0!3m2!1sen!2sin!4v1757667577672!5m2!1sen!2sin"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              target="_blank"
+            ></iframe>
+          </div>
+          <p class="text-left md:text-right text-[white]">
+            4th floor, CSR Estates, Plot No.8, Sector-1, <br />HUDA Techno
+            Enclave, Madhapur, Hyderabad - 500081
+          </p>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+
+      <div
+        class="bg-[#5E6C52] max-w-[1400px] w-full text-center py-4 px-4 md:px-8 text-xs md:text-sm"
+      >
+        <p class="text-[white]">
+          © - 2025 Copyright. CSR Estates| All rights reserved |<a
+            href="D:\CSRDevelopment\privacy.html"
+            class="hover:text-green-400"
+            >Privacy Policy</a
+          >
+          <br />
+          Designed & Developed by
+          <a
+            href="https://whitethoughts.in/"
+            class="hover:text-green-400"
+            target="_blank"
+            >White Thoughts and Branding</a
+          >
+        </p>
+      </div>
+    </footer>
+    <!-- Footer End -->
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script>
+      const activeIndicator = "./assets/Home/carouselActiveImage.svg";
+      const inactiveIndicator = "./assets/Home/carouselIndicator.svg";
+
+      const swiper = new Swiper(".swiper", {
+        loop: true,
+        speed: 700,
+        autoplay: {
+          delay: 10000,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+          renderBullet: function (index, className) {
+            return `<img alt="carousel-indicator" class="${className} w-4 h-4 sm:w-6 sm:h-6" src="${inactiveIndicator}" />`;
+          },
+        },
+        on: {
+          init: function () {
+            updateIndicators(this);
+          },
+          slideChange: function () {
+            updateIndicators(this);
+          },
+        },
+      });
+      function updateIndicators(swiperInstance) {
+        const bullets = document.querySelectorAll(".swiper-pagination img");
+        bullets.forEach((img, i) => {
+          img.src =
+            i === swiperInstance.realIndex
+              ? activeIndicator
+              : inactiveIndicator;
+        });
+      }
+    </script>
+  </body>
+</html>

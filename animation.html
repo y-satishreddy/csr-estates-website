@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scroll Zoom Background</title>
+
+    <!-- ✅ Skrollr CSS and custom styles -->
+    <style>
+      html,
+      body {
+        position: relative;
+        margin: 0;
+        height: 2000px;
+        overflow-x: hidden;
+      }
+
+      #image {
+        width: 100%;
+        height: 100vh;
+        min-height: 600px;
+        display: block;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-size: 150% auto;
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-image: url("https://upload.wikimedia.org/wikipedia/commons/b/bc/Rosegarden_ubc.jpg");
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ✅ Scroll-animated image div -->
+    <div
+      id="image"
+      data-0="background-size:150% auto;"
+      data-500="background-size:100% auto; position:fixed; top:0;"
+      data-501="position:absolute; top:501px;"
+    ></div>
+
+    <!-- ✅ Skrollr JS (CDN) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/skrollr/0.6.30/skrollr.min.js"></script>
+
+    <!-- ✅ Init Script -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        skrollr.init();
+      });
+    </script>
+  </body>
+</html>
